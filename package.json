@@ -1,0 +1,13 @@
+{
+  "name": "orbit-split",
+  "version": "0.1.0",
+  "description": "Atomic split payments on Stellar: pay every collaborator in one transaction, verify one receipt.",
+  "type": "module",
+  "scripts": {
+    "demo": "node demo.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.0.0"
+  }
+}
