@@ -1,6 +1,6 @@
 # Orbit Split
 
-Pay every collaborator in **one atomic Stellar transaction** — all shares land, or none do.
+Pay every collaborator in **one atomic Stellar transaction**, all shares land, or none do.
 
 Built for Stellar Hacks: Full Orbit (2026 Year in Review).
 
